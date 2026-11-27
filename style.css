@@ -1,0 +1,29 @@
+h1, h2 {
+  color: saddlebrown;
+}
+body{
+  background-color: #fdf6ec;
+    font-family: Georgia, 'Times New Roman', Times, serif; 
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+}
+img {
+  max-width: 100%;
+  height: 300px;
+  object-fit: cover;
+  width: 100%;
+}
+.call-button {
+  display: inline-block;
+  background-color: saddlebrown;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.call-button:hover { 
+  background-color: sienna;
+transition: background-color 0.2s;
+line-height: 1.6;
+}
